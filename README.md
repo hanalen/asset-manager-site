@@ -10,7 +10,3 @@
 GitHub Pages: Settings → Pages → Deploy from a branch → main / (root).
 
 공개 주소: https://hanalen.github.io/asset-manager-site/
-
-Google 사이트 소유권 확인용 메타태그는 유지합니다. 사이트 배포와 Google OAuth 심사·승인은 별도 절차입니다.
-
-OAuth JSON·토큰·사용자 DB·증빙·앱 소스는 이 저장소에 넣지 않습니다. 별도 빌드나 외부 스크립트 없이 정적 HTML/CSS로 제공합니다.
